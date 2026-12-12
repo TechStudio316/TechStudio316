@@ -67,11 +67,14 @@ I studied Agricultural Economics and Extension and worked with Ondo State’s Ag
 
 Some source repositories are private; only public repositories and product pages are linked here.
 
-## 03 · Field notes
+## 03 · Research
 
-- My undergraduate research examined how smallholder farmers in **Akure North** use ICT.
-- I’ve studied cocoa production trends in Ondo State and proposed a **Laravel/MySQL** framework for tracking farm data over time.
-- I completed **Business Analytics with Excel** through Simplilearn SkillUp.
+**Papers on [Academia.edu](https://independent.academia.edu/AdesinaArojo)**
+
+- **[Fading Brown Gold: A Historical and Contemporary Analysis of the Decline in Cocoa Production in Ondo State, Nigeria](https://www.academia.edu/167091836/FADING_BROWN_GOLD_A_HISTORICAL_AND_CONTEMPORARY_ANALYSIS_OF_THE_DECLINE_IN_COCOA_PRODUCTION_IN_ONDO_STATE_NIGERIA)** (2026). Examines how Ondo's cocoa sector changed over time and discusses replanting and better farm records.
+- **[A Relational Framework for Distributed Agricultural Extension: Leveraging Laravel-MySQL Architectures for Longitudinal Farm Data Tracking in Nigeria](https://www.academia.edu/167091118/A_RELATIONAL_FRAMEWORK_FOR_DISTRIBUTED_AGRICULTURAL_EXTENSION_LEVERAGING_LARAVEL_MYSQL_ARCHITECTURES_FOR_LONGITUDINAL_FARM_DATA_TRACKING_IN_NIGERIA)** (2026). Proposes an offline-first Laravel/MySQL system for recording crop history, seed provenance, and yield over time.
+
+**Other work:** My undergraduate research examined how smallholder farmers in Akure North use ICT. I also completed Business Analytics with Excel through Simplilearn SkillUp.
 
 ## 04 · On GitHub
 
