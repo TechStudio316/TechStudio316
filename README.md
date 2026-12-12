@@ -35,13 +35,37 @@ I studied Agricultural Economics and Extension and worked with Ondo State’s Ag
 ![Google Sheets](https://img.shields.io/badge/Google_Sheets-177447?style=flat-square&logo=googlesheets&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=222222)
 
-## 02 · Selected projects
+## 02 · Project portfolio
+
+### AgriTech
 
 | Project | What I built |
 | --- | --- |
-| **DigiFarms** | A Laravel-based AgriTech platform that brings research into field operations. It includes an AI-assisted Farm Doctor for crop disease identification, local weather insights, and GIS mapping for extension services. |
-| **[SchoolRMS](https://www.schoolrms.com.ng/)** | A school results management system that helps teachers record assessments and produce report cards. [View the public repository](https://github.com/TechStudio316/schoolrmsaas). |
-| **SmartClassPRO** | An online classroom platform with scheduling, WebRTC sessions and messaging. |
+| **DigiFarms** | Laravel-based AgriTech platform that brings research into field operations through AI-assisted crop disease identification, local weather insights, and GIS mapping for extension services. |
+
+### Education and school operations
+
+| Project | What I built |
+| --- | --- |
+| **[SchoolRMS](https://www.schoolrms.com.ng/)** | School management suite that brings student records, assessments, report cards, fees and parent access together. Includes the **ResultPortal** and **Accounts** modules. [Public repository](https://github.com/TechStudio316/schoolrmsaas). |
+| **SchoolFinancePRO** | Standalone school fees and accounts application with billing, invoices, receipts and role-specific dashboards. |
+| **SmartClassPRO** | Online classroom platform with scheduling, live WebRTC sessions and messaging. |
+| **CBTpro** | PHP/MySQL assessment software designed for offline computer-based testing, with shuffled exams and results. |
+| **[Quizer](https://github.com/TechStudio316/quizer)** | Quiz competition application for registration, timed tests and results. |
+| **iSchool** | Digital learning platform with Android and Windows clients. |
+| **[360 Evaluation](https://github.com/TechStudio316/360evaluation)** | School staff appraisal and peer-observation project. |
+| **School admissions web tools** | Mobile-friendly admissions and QR entry points for school websites. |
+
+### Business and productivity
+
+| Project | What I built |
+| --- | --- |
+| **Coop316** | Cooperative management application for organising member records and financial activity. |
+| **OffClock Prime** | Partner referral platform with a product catalogue, referral tracking and commission reporting. |
+| **SocialMediaPRO** | Self-hosted publishing tool for drafting, queuing and automating social content, with AI-assisted captions. |
+| **[Techstudio316 website](https://github.com/TechStudio316/techstudio316.github.io)** | Company portfolio site presenting its education, AgriTech and other software work. |
+
+Some source repositories are private; only public repositories and product pages are linked here.
 
 ## 03 · Field notes
 
